@@ -17,10 +17,7 @@ This project is a responsive Funngro website revamp created for the evaluation b
 ## How to Use
 
 1. Open `index.html` in a browser for a local preview.
-2. Deploy the project on GitHub Pages, Netlify, or Vercel.
-3. Replace all `https://example.com/` URLs with your deployed website link.
-4. Submit the live link and the SEO report in the Funngro remark section.
 
 ## Suggested Submission Remark
 
-I created a responsive Funngro website revamp with dedicated Company and Teen pages and SEO-friendly content. Live website link: [paste deployed link here]
+I created a responsive Funngro website revamp with dedicated Company and Teen pages and SEO-friendly content. Live website link: [https://funngro-evaluation-project.vercel.app/]
